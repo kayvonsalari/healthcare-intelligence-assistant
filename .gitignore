@@ -1,0 +1,13 @@
+# secrets
+.env
+config.json
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+# data and large files
+*.zip
+*.db
+*.csv
+data/
+*.pt
+*.pkl

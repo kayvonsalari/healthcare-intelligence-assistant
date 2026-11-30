@@ -60,3 +60,11 @@ User query → NL-to-SQL translation → Query classification →
 ---
 
 *Part of Kayvon Salari's agentic AI portfolio. [kayvonsalari.github.io](https://kayvonsalari.github.io)*
+
+## How to run
+
+The code is in `healthcare_hitl_assistant.ipynb`.
+
+- The notebook was written for Google Colab (it installs its own packages in the first cells); open it there or in Jupyter and run the cells top to bottom.
+- Add your OpenAI key as a Colab secret named `OPENAI_KEY`.
+- No data is stored in this repo. The notebook downloads the public Synthea sample dataset (synthetic patients, not real people) from synthetichealth.github.io and builds a local `healthcare.db` from it.
